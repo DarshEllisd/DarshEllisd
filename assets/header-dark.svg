@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Darsh Verma</title>
+  <desc>BITS Pilani Goa — GPU Systems, Edge AI, and Full-Stack Engineering</desc>
+  <!-- Eyebrow label matching .section-label::before from DESIGN.md -->
+  <rect x="0" y="21" width="20" height="2" rx="1" fill="#818cf8"/>
+  <text x="28" y="26" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="1.4" fill="#818cf8">BITS PILANI GOA · SYSTEMS &amp; APPLIED AI</text>
+
+  <!-- Display Name -->
+  <text x="0" y="80" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.3" fill="#e6edf3">Darsh Verma<tspan fill="#818cf8">.</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="0" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8b949e">GPU power efficiency, on-device AI inference, and full-stack tools.</text>
+
+  <!-- Minimal right-side metadata -->
+  <text x="880" y="80" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="400" fill="#6e7681">@DarshEllisd</text>
+  <text x="880" y="102" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#818cf8">HiPC &apos;26 SRS</text>
+
+  <!-- Hairline divider with indigo anchor -->
+  <line x1="0" y1="138" x2="880" y2="138" stroke="#f0f6fc" stroke-opacity="0.12" stroke-width="1"/>
+  <rect x="0" y="137" width="32" height="2" rx="1" fill="#818cf8"/>
+</svg>
